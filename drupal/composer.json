@@ -62,15 +62,14 @@
         "drupal/config_inspector": "dev-2.1.x",
         "drupal/config_update": "2.0.x-dev",
         "drupal/context": "^5.0@RC",
-        "drupal/core": "~11.3.14",
-        "drupal/core-composer-scaffold": "11.3.19",
-        "drupal/core-project-message": "11.3.19",
-        "drupal/core-recommended": "11.3.19",
+        "drupal/core-composer-scaffold": "11.4.13",
+        "drupal/core-project-message": "11.4.13",
+        "drupal/core-recommended": "11.4.13",
         "drupal/devel": "^5.1",
         "drupal/display_field_copy": "^2.0",
         "drupal/ds": "^3.30",
         "drupal/facets": "2.0.x-dev",
-        "drupal/field_permissions": "^1.0@RC",
+        "drupal/field_permissions": "^1.6",
         "drupal/file_mdm": "^3.1",
         "drupal/file_mdm_exif": "^3",
         "drupal/flag": "^4.0",
@@ -87,7 +86,7 @@
         "drupal/quick_node_clone": "^1.1",
         "drupal/restui": "^1.1",
         "drupal/role_theme_switcher": "dev-3557239-new-constructor-argument#9c1b9ffc9c33836bab5ac02bc05c3ff3fc37eae6",
-        "drupal/s3fs": "3.x-dev",
+        "drupal/s3fs": "^3.12",
         "drupal/schema_metatag": "^3.0",
         "drupal/search_api": "^1.4",
         "drupal/search_api_attachments": "^9.0",
@@ -155,13 +154,15 @@
         "devizzent/cebe-php-openapi": "dev-master",
         "drupal/config_batch_export": "^2.0",
         "drupal/ckeditor_lts": "^1.0",
-        "drupal/externalauth": "^2.0.13"
+        "drupal/externalauth": "^2.0.13",
+        "phpoffice/phpspreadsheet": "^5.11.0",
+        "masterminds/html5": "^2.12"
     },
     "require-dev": {
         "mglaman/drupal-check": "^1.1",
         "rector/rector": "^1",
         "phpstan/phpstan": "^1",
-        "drupal/core-dev": "11.3.19"
+        "drupal/core-dev": "11.4.13"
     },
     "conflict": {
         "drupal/drupal": "*"
@@ -180,7 +181,8 @@
             "dealerdirect/phpcodesniffer-composer-installer": true,
             "phpstan/extension-installer": true,
             "php-http/discovery": true,
-            "tbachert/spi": true
+            "tbachert/spi": true,
+            "symfony/runtime": true
         },
         "preferred-install": {
             "archipelago/*": "source",
